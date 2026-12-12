@@ -13,13 +13,13 @@ pub mod records;
 pub mod text;
 pub mod tileset;
 pub mod units;
-mod vehicles;
-mod objectives;
-mod canisters;
-mod edit;
-mod links;
-mod mission;
-mod roster;
+pub mod vehicles;
+pub mod objectives;
+pub mod canisters;
+pub mod edit;
+pub mod links;
+pub mod mission;
+pub mod roster;
 /// Version of this core, so children can check which one they built with.
 pub const VERSION: &str = env!("CARGO_PKG_VERSION");
 
