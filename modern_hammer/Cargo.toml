@@ -2,7 +2,7 @@
 name = "modern_hammer"
 shared_crate = {
     git = "https://github.com/Fraser-P-Chris/other-project.git",
-    tag = "v0.1.0",
+    tag = "v0.1.1",
 }
 version.workspace = true
 edition.workspace = true
