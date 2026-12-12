@@ -7,15 +7,19 @@
 //! check, rules for new characters) stays in the editor for now.
 
 pub mod anim;
-pub mod draw;
 pub mod fields;
 pub mod map;
 pub mod records;
-pub mod sight;
 pub mod text;
 pub mod tileset;
 pub mod units;
-
+mod vehicles;
+mod objectives;
+mod canisters;
+mod edit;
+mod links;
+mod mission;
+mod roster;
 /// Version of this core, so children can check which one they built with.
 pub const VERSION: &str = env!("CARGO_PKG_VERSION");
 

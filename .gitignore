@@ -2,3 +2,6 @@ target/
 # Game material: private, never commit (hammer95 AGENTS.md rule 2)
 /data
 /private
+
+.DS_Store
+.idea/
