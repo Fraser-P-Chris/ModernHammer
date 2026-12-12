@@ -1,0 +1,22 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/rules/minimap_colours.txt; no value or text comes from the game.
+
+format = 1
+
+[terrain 0]
+colours = 354 921 795 695 427 479 224
+
+[terrain 1]
+colours = 117 487 161 859 868 316 493
+
+[terrain 2]
+colours = 81 91 22 96 16 76 75
+
+[terrain 3]
+colours = 30 50 88 56 55 79 96
+
+[terrain 4]
+colours = 79 45 83 33 84 13 66
+
+[terrain 5]
+colours = 387 784 254 929 435 402 467

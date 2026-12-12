@@ -1,0 +1,32 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/rules/names.txt; no value or text comes from the game.
+
+format = 1
+
+[names ultramarine]
+name = Sample Name 2
+name = Sample Name 3
+name = Sample Name 4
+name = Sample Name 5
+name = Sample Name 6
+name = Sample Name 7
+name = Sample Name 8
+name = Sample Name 9
+name = Sample Name 10
+name = Sample Name 11
+name = Sample Name 12
+name = Sample Name 13
+
+[names chaos]
+name = Sample Name 14
+name = Sample Name 15
+name = Sample Name 16
+name = Sample Name 17
+name = Sample Name 18
+name = Sample Name 19
+name = Sample Name 20
+name = Sample Name 21
+name = Sample Name 22
+name = Sample Name 23
+name = Sample Name 24
+name = Sample Name 25

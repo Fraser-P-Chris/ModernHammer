@@ -1,0 +1,8 @@
+# Sample map, made up by tools/make_samples.py (samples/README.md).
+
+format = 1
+name = Sample01
+tileset = sample01
+size = 130 100 7
+play_from = 50 40
+play_to = 79 59

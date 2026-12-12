@@ -1,0 +1,40 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/text/encyclopedia.txt; no value or text comes from the game.
+
+format = 1
+
+[category 0]
+name = Sample Name 2
+
+[item 0]
+name = Sample Name 3
+text = Sample text 4.\n
+
+[item 1]
+name = Sample Name 5
+text = Sample text 6.\n
+
+[item 2]
+name = Sample Name 7
+text = Sample text 8.\n
+
+[item 3]
+name = Sample Name 9
+text = Sample text 10.\n
+
+[item 4]
+name = Sample Name 11
+text = Sample text 12.\n
+
+[item 5]
+name = Sample Name 13
+text = Sample text 14.\n
+
+[category 1]
+name = Sample Name 15
+
+[category 2]
+name = Sample Name 16
+
+[category 3]
+name = Sample Name 17

@@ -1,0 +1,32 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/maps/chapter01/objectives.txt; no value or text comes from the game.
+
+format = 1
+
+[objective ob0]
+pos = 61 51 0
+raw_0003 = 00
+direction = n
+class = objective
+raw_0006 = 0000
+animation_id = 0
+animation_group = 0
+raw_000e = 00*38 000000000000000000000000
+importance = primary
+kind = item
+raw_0042 = 000000000000
+which = 0
+raw_0049 = 000000
+goal = pick_up
+raw_004d = 00
+action_points = 0
+radius = 0
+result = victory
+who = anyone
+raw_0053 = 00
+experience = 15
+raw_0056 = 0000
+alt_destroy = 0
+alt_experience = 0
+raw_005e = 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000 00*213 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 00*211
+message = Sample text 27.

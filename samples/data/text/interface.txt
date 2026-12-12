@@ -1,0 +1,18 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/text/interface.txt; no value or text comes from the game.
+
+format = 1
+
+[texts]
+text = 40721 Sample text 2.
+text = 40149 Sample text 3.
+text = 40141 Sample text 4.
+text = 40141 Sample text 5.
+text = 50731 Sample text 6.
+text = 50731 Sample text 7.
+text = 40142 Sample text 8.
+text = 40142 Sample text 9.
+text = 40143 Sample text 10.
+text = 40143 Sample text 11.
+text = 40144 Sample text 12.
+text = 40144 Sample text 13.

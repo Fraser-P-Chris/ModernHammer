@@ -1,0 +1,154 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/maps/chapter01/triggers.txt; no value or text comes from the game.
+
+format = 1
+
+[trigger t0]
+pos = 64 58 0
+raw_0003 = 00
+direction = n
+class = trigger
+raw_0006 = 0000
+animation_id = 0
+animation_group = 0
+raw_000e = 00*38 000000000000000000000000
+type = turn
+enables = none
+activates = none
+raw_00a5 = 000000
+single_use = 1
+needs_line_of_sight = 0
+radius = 0
+raw_00b1 = 00*11
+max_count = 0
+count = 0
+character_kind = 255
+min_enemies = 255
+max_enemies = 0
+key_colour = 0
+raw_00c2 = 0000
+
+[trigger t1]
+pos = 66 41 0
+raw_0003 = 00
+direction = n
+class = trigger
+raw_0006 = 0000
+animation_id = 0
+animation_group = 0
+raw_000e = 00*38 000000000000000000000000
+type = turn
+enables = none
+activates = none none none none none none none
+raw_00a5 = 000000
+single_use = 1
+needs_line_of_sight = 0
+radius = 0
+raw_00b1 = 00*11
+max_count = 0
+count = 0
+character_kind = 255
+min_enemies = 255
+max_enemies = 0
+key_colour = 0
+raw_00c2 = 0000
+
+[trigger t2]
+pos = 53 54 0
+raw_0003 = 00
+direction = n
+class = trigger
+raw_0006 = 0000
+animation_id = 0
+animation_group = 0
+raw_000e = 00*38 000000000000000000000000
+type = button
+enables = none
+activates = none
+raw_00a5 = 000000
+single_use = 0
+needs_line_of_sight = 0
+radius = 0
+raw_00b1 = 0000000000000000000000
+max_count = 0
+count = 0
+character_kind = 255
+min_enemies = 255
+max_enemies = 0
+key_colour = 0
+raw_00c2 = 0000
+
+[trigger t3]
+pos = 70 53 0
+raw_0003 = 00
+direction = n
+class = trigger
+raw_0006 = 0000
+animation_id = 0
+animation_group = 0
+raw_000e = 00*38 000000000000000000000000
+type = proximity
+enables = none
+activates = none
+raw_00a5 = 000000
+single_use = 1
+needs_line_of_sight = 1
+radius = 5
+raw_00b1 = 0000000000000000000000
+max_count = 0
+count = 0
+character_kind = 255
+min_enemies = 255
+max_enemies = 0
+key_colour = 0
+raw_00c2 = 0000
+
+[trigger t4]
+pos = 59 56 0
+raw_0003 = 00
+direction = n
+class = trigger
+raw_0006 = 0000
+animation_id = 0
+animation_group = 0
+raw_000e = 00*38 000000000000000000000000
+type = button
+enables = none
+activates = none none
+raw_00a5 = 000000
+single_use = 0
+needs_line_of_sight = 0
+radius = 0
+raw_00b1 = 0000000000000000000000
+max_count = 0
+count = 0
+character_kind = 255
+min_enemies = 255
+max_enemies = 0
+key_colour = 0
+raw_00c2 = 0000
+
+[trigger t5]
+pos = 62 51 0
+raw_0003 = 00
+direction = n
+class = trigger
+raw_0006 = 0000
+animation_id = 0
+animation_group = 0
+raw_000e = 00*38 000000000000000000000000
+type = proximity
+enables = none
+activates = none
+raw_00a5 = 000000
+single_use = 1
+needs_line_of_sight = 1
+radius = 7
+raw_00b1 = 0000000000000000000000
+max_count = 0
+count = 0
+character_kind = 255
+min_enemies = 255
+max_enemies = 0
+key_colour = 0
+raw_00c2 = 0000

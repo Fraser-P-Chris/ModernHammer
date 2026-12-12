@@ -1,0 +1,65 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/rules/sounds.txt; no value or text comes from the game.
+
+format = 1
+
+[section SAMPLE 1]
+row = Sample in 6 1
+row = Sample die 9 1
+row = Sample hitw 5 1
+row = Sample hith 5 1
+row = Sample hitf 3 1
+row = Sample nr 7 1
+row = Sample es 4 1
+row = Sample sck 6 1
+row = Sample sck 1 2
+row = Sample sck 1 5
+row = Sample sck 1 1
+row = Sample sck 1 0
+
+[section SAMPLE 2]
+row = Sample die 2 1
+row = Sample hitw 2 1
+row = Sample hith 2 1
+row = Sample hitf 5 1
+row = Sample nr 5 1
+row = Sample es 7 1
+row = Sample sck 0 1
+row = Sample sck 1 1
+row = Sample sck 1 8
+row = Sample pbt 4 1
+row = Sample wj 0 1
+row = Sample we 4 1
+
+[section SAMPLE 3]
+row = Sample 31
+row = 0 grass 897
+row = 1 dirt 779
+row = 7 none 652
+row = 3 none 712
+row = 6 none 137
+row = 2 dirt 143
+row = 0 none 466
+row = 2 dirt 878
+row = 8 dirt 434
+row = 4 none 115
+row = 48 snow 729
+
+[section SAMPLE 4]
+row = Sample Sample 164
+row = Sample Sample 932
+row = Sample Sample 946
+row = Sample Sample 648
+row = Sample Sample 265
+row = Sample Sample 995
+row = Sample Sample 907
+row = Sample Sample 903
+row = Sample Sample 382
+row = Sample Sample 403
+row = Sample Sample 163
+row = Sample Sample 326
+
+[section SAMPLE 5]
+
+[section SAMPLE 6]
+row = Sample 575

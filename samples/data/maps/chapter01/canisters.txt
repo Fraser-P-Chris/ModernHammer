@@ -1,0 +1,43 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/maps/chapter01/canisters.txt; no value or text comes from the game.
+
+format = 1
+
+[canister c0]
+pos = 69 50 0
+raw_0003 = 00
+direction = n
+class = canister
+raw_0006 = 0000
+animation_id = 0
+animation_group = 222
+raw_000e = 00*38 000000000000000000000000
+type = box
+body_type = 208
+raw_0042 = 0000
+
+[canister c1]
+pos = 79 45 0
+raw_0003 = 00
+direction = n
+class = canister
+raw_0006 = 0000
+animation_id = 0
+animation_group = 162
+raw_000e = 00*38 000000000000000000000000
+type = box
+body_type = 373
+raw_0042 = 0000
+
+[canister c2]
+pos = 59 56 0
+raw_0003 = 00
+direction = n
+class = canister
+raw_0006 = 0000
+animation_id = 0
+animation_group = 289
+raw_000e = 00*38 000000000000000000000000
+type = single_item
+body_type = 53
+raw_0042 = 0000

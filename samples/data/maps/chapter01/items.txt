@@ -1,0 +1,136 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/maps/chapter01/items.txt; no value or text comes from the game.
+
+format = 1
+
+[item i0]
+type = grenade
+raw_0001 = 00
+holder_index = 0
+holder_kind = unit
+item_trigger = 255
+raw_0006 = 0000
+ultra_equipment = 1
+delay = 0
+from_unit = 255
+in_weapon = none
+shots_left = 0
+key_trigger = 255
+status = 0
+weapon_def = 68
+raw_0015 = 00
+clip = none
+combi_weapon = 0
+second_clip = none
+second_status = 0
+raw_001f = 00
+
+[item i1]
+type = clip
+raw_0001 = 00
+holder_index = 0
+holder_kind = unit
+item_trigger = 255
+raw_0006 = 0000
+ultra_equipment = 1
+delay = 0
+from_unit = 255
+in_weapon = none
+shots_left = 98
+key_trigger = 255
+status = 0
+weapon_def = 1
+raw_0015 = 00
+clip = none
+combi_weapon = 0
+second_clip = none
+second_status = 0
+raw_001f = 00
+
+[item i2]
+type = clip
+raw_0001 = 00
+holder_index = 0
+holder_kind = unit
+item_trigger = 255
+raw_0006 = 0000
+ultra_equipment = 1
+delay = 0
+from_unit = 255
+in_weapon = none
+shots_left = 99
+key_trigger = 255
+status = 0
+weapon_def = 1
+raw_0015 = 00
+clip = none
+combi_weapon = 0
+second_clip = none
+second_status = 0
+raw_001f = 00
+
+[item i3]
+type = clip
+raw_0001 = 00
+holder_index = 0
+holder_kind = unit
+item_trigger = 255
+raw_0006 = 0000
+ultra_equipment = 1
+delay = 0
+from_unit = 255
+in_weapon = none
+shots_left = 19
+key_trigger = 255
+status = 0
+weapon_def = 3
+raw_0015 = 00
+clip = none
+combi_weapon = 0
+second_clip = none
+second_status = 0
+raw_001f = 00
+
+[item i4]
+type = clip
+raw_0001 = 00
+holder_index = 0
+holder_kind = unit
+item_trigger = 255
+raw_0006 = 0000
+ultra_equipment = 1
+delay = 0
+from_unit = 255
+in_weapon = none
+shots_left = 13
+key_trigger = 255
+status = 0
+weapon_def = 2
+raw_0015 = 00
+clip = none
+combi_weapon = 0
+second_clip = none
+second_status = 0
+raw_001f = 00
+
+[item i5]
+type = weapon
+raw_0001 = 00
+holder_index = 0
+holder_kind = unit
+item_trigger = 255
+raw_0006 = 0000
+ultra_equipment = 1
+delay = 0
+from_unit = 255
+in_weapon = none
+shots_left = 0
+key_trigger = 255
+status = 0
+weapon_def = 5
+raw_0015 = 00
+clip = none
+combi_weapon = 0
+second_clip = none
+second_status = 0
+raw_001f = 00

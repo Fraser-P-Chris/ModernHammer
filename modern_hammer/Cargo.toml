@@ -1,0 +1,10 @@
+[package]
+name = "modern_hammer"
+version.workspace = true
+edition.workspace = true
+
+# Rule: no Bevy (or any other engine/UI crate) here. Core is plain Rust,
+# so the editor and the client can each move Bevy versions on their own.
+[dependencies]
+# Reading the converted animation sheets (anim.rs). Same version as the editor.
+png = "0.18.1"

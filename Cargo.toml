@@ -1,0 +1,9 @@
+# ModernHammer: the shared core of the Hammer95 rebuild.
+# Children (hammer95 editor, HammerClient) depend on this repo by git tag.
+[workspace]
+resolver = "3"
+members = ["modern_hammer"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"

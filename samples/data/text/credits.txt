@@ -1,0 +1,52 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/text/credits.txt; no value or text comes from the game.
+
+format = 1
+
+[group 0]
+heading = Sample text 2.
+line =
+
+[group 1]
+heading = Sample text 4.
+line =
+line = Sample text 6.
+line =
+line =
+line =
+
+[group 2]
+heading = Sample text 10.
+line =
+line = Sample text 12.
+line =
+line =
+line =
+
+[group 3]
+heading = Sample text 16.
+line =
+line = Sample text 18.
+line = Sample text 19.
+line = Sample text 20.
+line = Sample text 21.
+line =
+line =
+line =
+
+[group 4]
+heading = Sample text 25.
+line =
+line = Sample text 27.
+line =
+line =
+line =
+
+[group 5]
+heading = Sample text 31.
+line =
+line = Sample text 33.
+line = Sample text 34.
+line =
+line =
+line =

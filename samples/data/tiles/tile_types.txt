@@ -1,0 +1,58 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/tiles/tile_types.txt; no value or text comes from the game.
+
+format = 1
+
+[tile 0]
+flags = transparent
+move_cost = 1
+protection = 94
+visibility = 19
+gradient = flat
+stop_move = b_n b_ne b_e b_nw b_m b_se b_w b_sw b_s
+stop_sight = b_n b_ne b_e b_nw b_m b_se b_w b_sw b_s
+
+[tile 1]
+flags = -
+move_cost = 0
+protection = 0
+visibility = 45
+gradient = flat
+stop_move = -
+stop_sight = -
+
+[tile 2]
+flags = notenterable transparent
+move_cost = 0
+protection = 52
+visibility = 73
+gradient = flat
+stop_move = b_n b_ne b_e b_nw b_m b_se b_w b_sw b_s m_n m_ne m_e m_nw m_m m_se m_w m_sw m_s t_n t_ne t_e t_nw t_m t_se t_w t_sw t_s
+stop_sight = b_n b_ne b_e b_nw b_m b_se b_w b_sw b_s m_n m_ne m_e m_nw m_m m_se m_w m_sw m_s t_n t_ne t_e t_nw t_m t_se t_w t_sw t_s
+
+[tile 3]
+flags = -
+move_cost = 3
+protection = 61
+visibility = 24
+gradient = n
+stop_move = b_n b_ne b_e b_nw b_m b_se b_w b_sw b_s m_m m_se m_sw m_s t_s
+stop_sight = b_n b_ne b_e b_nw b_m b_se b_w b_sw b_s m_m m_se m_sw m_s t_s
+
+[tile 4]
+flags = -
+move_cost = 3
+protection = 70
+visibility = 41
+gradient = e
+stop_move = b_n b_ne b_e b_nw b_m b_se b_w b_sw b_s m_nw m_m m_w m_sw t_w
+stop_sight = b_n b_ne b_e b_nw b_m b_se b_w b_sw b_s m_nw m_m m_w m_sw t_w
+
+[tile 5]
+flags = -
+move_cost = 3
+protection = 17
+visibility = 73
+gradient = s
+stop_move = b_n b_ne b_e b_nw b_m b_se b_w b_sw b_s m_n m_ne m_nw m_m t_n
+stop_sight = b_n b_ne b_e b_nw b_m b_se b_w b_sw b_s m_n m_ne m_nw m_m t_n

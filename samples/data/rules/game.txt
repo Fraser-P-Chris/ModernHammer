@@ -1,0 +1,192 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/rules/game.txt; no value or text comes from the game.
+
+format = 1
+
+[action_points]
+cast_spell = 73
+walk = 4
+run = 6
+turn = 1
+crouch = 7
+stand = 5
+open_door = 8
+drop_item = 3
+pickup_item = 1
+throw_item = 70
+use_medikit = 50
+use_scanner = 48
+jump = 90
+throw_grenade = 42
+half_turn = 2
+clear_jammed_weapon = 66
+hand_to_hand_round = 46
+use_switch = 9
+use_key = 43
+board_disembark = 31
+when_on_fire = 49
+when_broken = 40
+
+[general]
+occasional_sound_percent = 62
+occasional_movement_sound = 47
+full_jump_fuel = 681
+max_jump_distance = 41
+fly_frames_per_cell = 0
+
+[armour]
+power_rating = 43
+terminator_rating = 537
+bloodthirster_rating = 354
+daemonic_rating = 75
+primitive_rating = 0
+horror_rating = 0
+dice = 84
+
+[general]
+jump_pixels_per_frame = 40
+character_animation_delay = 185
+vehicle_animation_delay = 637
+looping_effects_delay = 6145
+fire_animation_delay = 7414
+character_fire_transparency = 1
+missile_draw_offset = 4
+weapon_jam_per_10000 = 1001
+scan_frequency = 0
+cover_search_radius = 2
+dialog_auto_close_ms = 28521
+point_blank_ballistic_skill_bonus = 15
+point_blank_range = 0
+minimum_overwatch_shot_percent = 99
+multiple_select_drag_pixels = 15
+standing_guard_post_radius = 65
+max_daemon_fly_distance = 63
+spell_looping_volume_percent = 79
+percent_of_chaos_in_secondary_quadrant = 81
+number_of_random_crates = 5
+
+[vehicle_walk_transition_frame]
+deleted = 0 0 0 0 0 0 0 0
+ultra_rhino = 2 4 0 5 9 9 2 9
+ultra_predator = 8 1 4 6 5 1 6 5
+ultra_land_speeder = 4 6 6 3 4 8 0 0
+ultra_dreadnought = 4 6 0 9 3 2 3 8
+chaos_rhino = 9 1 2 9 3 9 8 4
+chaos_predator = 7 9 3 6 3 1 7 7
+chaos_dreadnought = 4 7 1 0 6 9 9 0
+
+[multiplayer_max_squads]
+terminator = 1
+tactical = 9
+assault = 4
+devastator = 7
+chaos = 1
+chaos_khorne = 1
+chaos_terminator = 1
+chaos_cultist = 2
+librarian = 1
+techmarine = 1
+apothecary = 1
+chaplain = 1
+captain = 1
+chaos_lord = 1
+chaos_chaplain = 1
+chaos_sorcerer = 1
+chaos_bloodthirster = 1
+chaos_bloodletter = 1
+chaos_flesh_hound = 1
+chaos_lord_of_change = 1
+chaos_flamer = 1
+chaos_pink_horror = 1
+chaos_blue_horror = 0
+
+[multiplayer_max_vehicles]
+ultra_rhino = 4
+ultra_predator = 7
+ultra_land_speeder = 5
+ultra_dreadnought = 3
+chaos_rhino = 8
+chaos_predator = 0
+chaos_dreadnought = 8
+
+[option_defaults]
+movies = 1
+music = 1
+combat_voices = 1
+grid = 0
+show_paths = 1
+point_save = 1
+auto_cut_level = 1
+show_unit_animations = 1
+combat_resolution = 1
+music_volume = 301
+sound_volume = 460
+unit_animation_speed_percent = 42
+effect_animation_speed_percent = 51
+
+[campaign]
+maps = Sample Sample Sample Sample Sample Sample Sample Sample Sample Sample Sample Sample Sample Sample Sample
+end_mission_sounds = none none Sample none none none none none none none none none none none none
+
+[ai]
+coherent_force_range = 1
+
+[ai_spell_weights]
+hell_fire = 0
+lightning_arc = 0
+gate = 0
+assail = 0
+displacement = 0
+machine_curse = 0
+scan = 0
+quickening = 4
+strength_of_mind = 0
+smite = 0
+iron_arm = 7
+salamander = 0
+teleport = 0
+psychic_shield = 0
+destroy_daemon = 0
+holocaust = 0
+scourge = 0
+purge = 0
+aura_of_fire = 0
+vortex = 0
+storm_of_wrath = 0
+aura_of_fortitude = 0
+pink_fire_of_tzeentch = 0
+bolt_of_change = 0
+tzeentch_fire_storm = 0
+
+[ai_target_weights]
+special_character = 97
+vehicle = 73
+terminator = 9
+heavy_weapon = 2
+regular = 9
+cultist = 1
+
+[ai]
+command_loop_limit = 178
+
+[random_map_ranges]
+vehicle_hill_height_min = 0
+vehicle_hill_height_max = 2
+vehicle_hill_width_min = 0
+vehicle_hill_width_max = 54
+vehicle_hill_density_min = 0
+vehicle_hill_density_max = 94
+vehicle_large_object_density_min = 0
+vehicle_large_object_density_max = 27
+vehicle_small_object_density_min = 0
+vehicle_small_object_density_max = 1
+no_vehicle_hill_height_min = 0
+no_vehicle_hill_height_max = 3
+no_vehicle_hill_width_min = 0
+no_vehicle_hill_width_max = 24
+no_vehicle_hill_density_min = 0
+no_vehicle_hill_density_max = 65
+no_vehicle_large_object_density_min = 0
+no_vehicle_large_object_density_max = 16
+no_vehicle_small_object_density_min = 0
+no_vehicle_small_object_density_max = 48

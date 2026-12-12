@@ -1,0 +1,60 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/rules/experience.txt; no value or text comes from the game.
+
+format = 1
+
+[experience]
+ranged = 69
+hand_to_hand = 82
+psyker = 59
+apothecary = 76
+techmarine = 39
+mission = 52
+combat = 105
+
+[kill_experience]
+chaos_space_marine = 59
+aspiring_chaos_champion = 51
+chaos_mighty_champion = 767
+chaos_exalted_champion = 932
+chaos_chaplain_champion = 720
+chaos_chaplain_mighty_champion = 198
+chaos_chaplain_exalted_champion = 552
+chaos_lord = 119
+chaos_sorcerer = 312
+chaos_sorcerer_champion = 608
+chaos_sorcerer_master = 640
+chaos_sorcerer_lord = 869
+chaos_space_marine_terminator = 760
+khorne_berzerkers = 123
+bloodthirster = 995
+bloodletter = 633
+fleshhound = 719
+lord_of_change = 837
+flamer = 700
+pink_horror = 518
+blue_horror = 87
+chaos_cultist = 93
+chaos_rhino = 219
+chaos_dreadnought = 588
+chaos_predator = 567
+
+[rank_experience]
+space_marine = 0
+space_marine_veteran = 348
+space_marine_hero = 9998
+space_marine_mighty_hero = 7105
+librarian_level_1 = 0
+librarian_level_2 = 555
+librarian_level_3 = 5161
+librarian_level_4 = 6934
+chaplain_champion = 0
+chaplain_hero = 705
+chaplain_mighty_champion = 7195
+
+[honours]
+terminator_honor_rank_required = veteran
+terminator_honor_num_kills_in_one_mission = 4
+marksman_honor_num_targets_required = 18
+imperial_laurel_num_missions_required_completed = 1
+purity_seal_num_missions_without_break_fail = 1

@@ -1,0 +1,40 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/maps/chapter01/squads.txt; no value or text comes from the game.
+
+format = 1
+
+[squad s0]
+type = 76
+units = none none none none none
+reactor = 0
+raw_0007 = 00
+
+[squad s1]
+type = 65
+units = none none none none none
+reactor = 0
+raw_0007 = 00
+
+[squad s2]
+type = 88
+units = none none none none none
+reactor = 5
+raw_0007 = 00
+
+[squad s3]
+type = 87
+units = none none none none none
+reactor = 5
+raw_0007 = 00
+
+[squad s4]
+type = 10
+units = - - - - none
+reactor = 6
+raw_0007 = 00
+
+[squad s5]
+type = 18
+units = - - none - -
+reactor = 8
+raw_0007 = 00

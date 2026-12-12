@@ -1,0 +1,45 @@
+# Scenery objects of the sample map. A multi-square object is stored once, at the
+# square of its anchor part; its other parts follow from next_part in the
+# tileset. Made up by tools/make_samples.py.
+
+format = 1
+
+[object o1]
+tile = smpprops_000
+pos = 52 42 0
+
+[object o2]
+tile = smpprops_000
+pos = 53 42 0
+
+[object o3]
+tile = smpprops_001
+pos = 54 44 0
+
+[object o4]
+tile = smpprops_002
+pos = 55 47 0
+
+[object o5]
+tile = smpprops_002
+pos = 66 55 0
+
+[object o6]
+tile = smpprops_003
+pos = 57 50 0
+
+[object o7]
+tile = smpprops_003
+pos = 64 50 0
+
+[object o8]
+tile = smpprops_004
+pos = 60 45 0
+
+[object o9]
+tile = smpprops_000
+pos = 71 45 1
+
+[object o10]
+tile = smpprops_002
+pos = 76 57 0

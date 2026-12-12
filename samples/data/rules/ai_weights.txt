@@ -1,0 +1,124 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/rules/ai_weights.txt; no value or text comes from the game.
+
+format = 1
+
+[unit tactical]
+scanner = 0
+medipack = 5
+overwatch = 1
+look_around = 4
+smoke = 82
+reload = 20
+shoot = 34
+melee = 14
+grenade = 97
+aimed_shot = 37
+crouch = 7
+stand = 9
+seek_cover = 7
+move = 4
+move_on_enemy = 6
+cast_spell = 99
+jump = 35
+unjam = 50
+
+[unit assault]
+scanner = 2
+medipack = 7
+overwatch = 1
+look_around = 9
+smoke = 91
+reload = 60
+shoot = 42
+melee = 99
+grenade = 30
+aimed_shot = 64
+crouch = 9
+stand = 2
+seek_cover = 9
+move = 5
+move_on_enemy = 7
+cast_spell = 57
+jump = 93
+unjam = 92
+
+[unit devastator]
+scanner = 8
+medipack = 5
+overwatch = 1
+look_around = 9
+smoke = 77
+reload = 96
+shoot = 20
+melee = 19
+grenade = 12
+aimed_shot = 69
+crouch = 7
+stand = 0
+seek_cover = 2
+move = 2
+move_on_enemy = 4
+cast_spell = 38
+jump = 47
+unjam = 94
+
+[unit terminator]
+scanner = 4
+medipack = 8
+overwatch = 1
+look_around = 7
+smoke = 76
+reload = 25
+shoot = 33
+melee = 56
+grenade = 22
+aimed_shot = 99
+crouch = 8
+stand = 4
+seek_cover = 0
+move = 6
+move_on_enemy = 0
+cast_spell = 28
+jump = 55
+unjam = 80
+
+[unit apothecary]
+scanner = 7
+medipack = 8
+overwatch = 1
+look_around = 6
+smoke = 92
+reload = 80
+shoot = 37
+melee = 81
+grenade = 97
+aimed_shot = 42
+crouch = 7
+stand = 4
+seek_cover = 3
+move = 8
+move_on_enemy = 1
+cast_spell = 22
+jump = 80
+unjam = 31
+
+[unit techmarine]
+scanner = 7
+medipack = 4
+overwatch = 1
+look_around = 7
+smoke = 11
+reload = 10
+shoot = 45
+melee = 69
+grenade = 42
+aimed_shot = 73
+crouch = 0
+stand = 9
+seek_cover = 6
+move = 8
+move_on_enemy = 4
+cast_spell = 40
+jump = 98
+unjam = 20

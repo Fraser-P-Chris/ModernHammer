@@ -1,0 +1,49 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/maps/chapter01/mission.txt; no value or text comes from the game.
+
+format = 1
+
+[briefing main]
+line =
+line = Sample text 3.
+line =
+line = Sample text 5.
+line =
+line = Sample text 7.
+line =
+line = Sample text 9.
+line =
+line = Sample text 11.
+line =
+line = Sample text 13.
+
+[mission_data m0]
+title = (empty)
+editor_briefing = Sample text 15.
+editor_briefing =
+editor_briefing = Sample text 17.
+editor_briefing =
+editor_briefing = Sample text 19.
+editor_briefing =
+editor_briefing = Sample text 21.
+editor_briefing =
+editor_briefing = Sample text 23.
+editor_briefing =
+raw_08ff = 000000000000000000
+allow_terminators = no
+allow_tactical_squad = yes
+allow_devastator_squad = no
+allow_assault_squad = no
+allow_captain = no
+allow_chaplain = no
+allow_apothecary = no
+allow_techmarine = no
+allow_librarian = no
+allow_vehicle_1 = no
+allow_vehicle_2 = no
+allow_vehicle_3 = no
+ultramarine_perspective = yes
+turn_limit = 0
+raw_093d = 000000
+secure_area = no
+must_leave_map = no

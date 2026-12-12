@@ -1,0 +1,88 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/rules/weapon_positions.txt; no value or text comes from the game.
+
+format = 1
+
+[section SAMPLE 1]
+row = Sample Sample Sample 18 69 1
+row = Sample Sample Sample 55 68 1
+row = Sample Sample Sample 46 37 1
+row = Sample Sample Sample 42 84 1
+row = Sample Sample Sample 38 87 1
+row = Sample Sample Sample 17 37 1
+row = Sample Sample Sample 51 53 1
+row = Sample Sample Sample 25 15 1
+row = Sample Sample Sample 30 18 1
+row = Sample Sample Sample 42 62 1
+row = Sample Sample Sample 17 49 1
+row = Sample Sample Sample 57 877 1
+
+[section SAMPLE 2]
+row = Sample Sample Sample 60 14 1
+row = Sample Sample Sample 734 69 1
+row = Sample Sample Sample 752 20 1
+row = Sample Sample Sample 81 912 1
+row = Sample Sample Sample 18 305 1
+row = Sample Sample Sample 42 27 1
+row = Sample Sample Sample 65 82 1
+row = Sample Sample Sample 65 17 1
+row = Sample Sample Sample 28 68 1
+row = Sample Sample Sample 130 52 1
+row = Sample Sample Sample 979 79 1
+row = Sample Sample Sample 70 968 1
+
+[section SAMPLE 3]
+row = Sample Sample Sample 47 70 4
+row = Sample Sample Sample 331 53 8
+row = Sample Sample Sample 910 292 0
+row = Sample Sample Sample 11 617 0
+row = Sample Sample Sample 49 492 2
+row = Sample Sample Sample 93 906 5
+row = Sample Sample Sample 5 31 9
+row = Sample Sample Sample 22 63 9
+row = Sample Sample Sample 41 42 8
+row = Sample Sample Sample 232 30 6
+row = Sample Sample Sample 138 501 7
+row = Sample Sample Sample 61 749 0
+
+[section SAMPLE 4]
+row = Sample Sample Sample 44 18 3
+row = Sample Sample Sample 248 42 7
+row = Sample Sample Sample 739 963 8
+row = Sample Sample Sample 85 276 2
+row = Sample Sample Sample 61 757 8
+row = Sample Sample Sample 49 91 0
+row = Sample Sample Sample 45 72 0
+row = Sample Sample Sample 25 63 9
+row = Sample Sample Sample 60 39 6
+row = Sample Sample Sample 645 98 9
+row = Sample Sample Sample 970 62 2
+row = Sample Sample Sample 80 264 4
+
+[section SAMPLE 5]
+row = Sample Sample Sample 58 18 1
+row = Sample Sample Sample 53 36 1
+row = Sample Sample Sample 72 40 1
+row = Sample Sample Sample 61 62 1
+row = Sample Sample Sample 57 70 1
+row = Sample Sample Sample 82 78 1
+row = Sample Sample Sample 94 88 1
+row = Sample Sample Sample 18 28 1
+row = Sample Sample Sample 65 87 1
+row = Sample Sample Sample 75 60 1
+row = Sample Sample Sample 46 49 1
+row = Sample Sample Sample 38 210 1
+
+[section SAMPLE 6]
+row = Sample Sample Sample 92 49 1
+row = Sample Sample Sample 477 76 1
+row = Sample Sample Sample 277 85 1
+row = Sample Sample Sample 27 99 1
+row = Sample Sample Sample 30 90 1
+row = Sample Sample Sample 12 35 1
+row = Sample Sample Sample 17 97 1
+row = Sample Sample Sample 52 36 1
+row = Sample Sample Sample 96 96 1
+row = Sample Sample Sample 463 45 1
+row = Sample Sample Sample 713 18 1
+row = Sample Sample Sample 750 830 1

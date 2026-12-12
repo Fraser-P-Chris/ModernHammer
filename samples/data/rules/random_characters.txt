@@ -1,0 +1,94 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/rules/random_characters.txt; no value or text comes from the game.
+
+format = 1
+
+[character marine 0]
+weapon_skill = 29-64
+ballistic_skill = 55-79
+health = 33-49
+leadership = 21-32
+toughness = 20-46
+strength = 48-82
+action_points = 74-79
+initiative = 46-94
+kill_experience = 0
+hand_attacks = 1
+fear_radius = 0
+terror_radius = 0
+terminator_honours = no
+
+[character marine 1]
+weapon_skill = 74-78
+ballistic_skill = 46-98
+health = 38-76
+leadership = 86-87
+toughness = 59-84
+strength = 35-49
+action_points = 17-22
+initiative = 32-48
+kill_experience = 0
+hand_attacks = 1
+fear_radius = 0
+terror_radius = 0
+terminator_honours = no
+
+[character marine 2]
+weapon_skill = 12-60
+ballistic_skill = 27-66
+health = 33-38
+leadership = 19-25
+toughness = 45-50
+strength = 13-70
+action_points = 60-78
+initiative = 30-44
+kill_experience = 0
+hand_attacks = 6
+fear_radius = 0
+terror_radius = 0
+terminator_honours = no
+
+[character marine 3]
+weapon_skill = 64-747
+ballistic_skill = 63-976
+health = 58-92
+leadership = 542-579
+toughness = 59-89
+strength = 35-72
+action_points = 27-54
+initiative = 69-93
+kill_experience = 0
+hand_attacks = 9
+fear_radius = 0
+terror_radius = 0
+terminator_honours = no
+
+[character marine_captain 0]
+weapon_skill = 135-826
+ballistic_skill = 624-773
+health = 426-691
+leadership = 402-588
+toughness = 41-55
+strength = 47-75
+action_points = 37-74
+initiative = 29-62
+kill_experience = 0
+hand_attacks = 6
+fear_radius = 0
+terror_radius = 0
+terminator_honours = no
+
+[character marine_captain 1]
+weapon_skill = 464-554
+ballistic_skill = 476-688
+health = 27-340
+leadership = 253-704
+toughness = 24-65
+strength = 79-98
+action_points = 73-80
+initiative = 39-82
+kill_experience = 0
+hand_attacks = 3
+fear_radius = 0
+terror_radius = 0
+terminator_honours = no

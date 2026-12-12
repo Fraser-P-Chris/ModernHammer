@@ -1,0 +1,367 @@
+# Sample tileset, drawn from scratch by tools/make_samples.py (samples/README.md).
+# Format: MAP_FORMAT.md section 7. Nothing here comes from the game: pictures,
+# palette, terrain types and their numbers are all made up.
+
+format = 1
+title = Sample tileset (made up)
+transparent_index = 255
+
+[type 1]
+flags = none
+move_cost = 1
+protection = 0
+visibility = 15
+slope = flat
+
+[grid blocks_move 1]
+... ... ...
+... ... ...
+... ... ...
+
+[grid blocks_sight 1]
+... ... ...
+... ... ...
+... ... ...
+
+[type 2]
+flags = none
+move_cost = 1
+protection = 40
+visibility = 15
+slope = flat
+
+[grid blocks_move 2]
+..X ..X ..X
+..X ..X ..X
+..X ..X ..X
+
+[grid blocks_sight 2]
+..X ..X ..X
+..X ..X ..X
+..X ..X ..X
+
+[type 3]
+flags = none
+move_cost = 1
+protection = 40
+visibility = 15
+slope = flat
+
+[grid blocks_move 3]
+... ... ...
+... ... ...
+XXX XXX XXX
+
+[grid blocks_sight 3]
+... ... ...
+... ... ...
+XXX XXX XXX
+
+[type 4]
+flags = none
+move_cost = 3
+protection = 30
+visibility = 15
+slope = flat
+
+[grid blocks_move 4]
+... ... ...
+.X. .X. ...
+... ... ...
+
+[grid blocks_sight 4]
+... ... ...
+.X. .X. ...
+... ... ...
+
+[type 5]
+flags = notenterable
+move_cost = 0
+protection = 63
+visibility = 15
+slope = flat
+
+[grid blocks_move 5]
+XXX XXX XXX
+XXX XXX XXX
+XXX XXX XXX
+
+[grid blocks_sight 5]
+XXX XXX XXX
+XXX XXX XXX
+XXX XXX XXX
+
+[type 6]
+flags = none
+move_cost = 2
+protection = 0
+visibility = 15
+slope = n
+
+[grid blocks_move 6]
+XXX ... ...
+XXX .X. ...
+XXX XXX .X.
+
+[grid blocks_sight 6]
+XXX ... ...
+XXX .X. ...
+XXX XXX .X.
+
+[type 7]
+flags = none
+move_cost = 2
+protection = 0
+visibility = 15
+slope = e
+
+[grid blocks_move 7]
+XXX X.. ...
+XXX XX. X..
+XXX X.. ...
+
+[grid blocks_sight 7]
+XXX X.. ...
+XXX XX. X..
+XXX X.. ...
+
+[type 8]
+flags = none
+move_cost = 2
+protection = 0
+visibility = 15
+slope = s
+
+[grid blocks_move 8]
+XXX XXX .X.
+XXX .X. ...
+XXX ... ...
+
+[grid blocks_sight 8]
+XXX XXX .X.
+XXX .X. ...
+XXX ... ...
+
+[type 9]
+flags = none
+move_cost = 2
+protection = 0
+visibility = 15
+slope = w
+
+[grid blocks_move 9]
+XXX ..X ...
+XXX .XX ..X
+XXX ..X ...
+
+[grid blocks_sight 9]
+XXX ..X ...
+XXX .XX ..X
+XXX ..X ...
+
+# grass
+
+[tile smpfloor_000]
+layer = floor
+code = ab
+image = images/smpfloor.png
+rect = 0 0 128 64
+offset = 209 322
+type = 1
+kind = 0
+
+# stone
+
+[tile smpfloor_001]
+layer = floor
+code = ac
+image = images/smpfloor.png
+rect = 129 0 128 64
+offset = 209 322
+type = 1
+kind = 0
+damaged = smpfloor_004
+
+# metal
+
+[tile smpfloor_002]
+layer = floor
+code = ad
+image = images/smpfloor.png
+rect = 258 0 128 64
+offset = 209 322
+type = 1
+kind = 0
+
+# sand
+
+[tile smpfloor_003]
+layer = floor
+code = ae
+image = images/smpfloor.png
+rect = 387 0 128 64
+offset = 209 322
+type = 1
+kind = 0
+
+# stone_cracked
+
+[tile smpfloor_004]
+layer = floor
+code = af
+image = images/smpfloor.png
+rect = 516 0 128 64
+offset = 209 322
+type = 1
+kind = 0
+
+# ramp_n
+
+[tile smpfloor_005]
+layer = floor
+code = ag
+image = images/smpfloor.png
+rect = 645 0 128 112
+offset = 209 274
+type = 6
+kind = 0
+
+# ramp_e
+
+[tile smpfloor_006]
+layer = floor
+code = ah
+image = images/smpfloor.png
+rect = 774 0 128 112
+offset = 209 274
+type = 7
+kind = 0
+
+# ramp_s
+
+[tile smpfloor_007]
+layer = floor
+code = ai
+image = images/smpfloor.png
+rect = 0 113 128 112
+offset = 209 274
+type = 8
+kind = 0
+
+# ramp_w
+
+[tile smpfloor_008]
+layer = floor
+code = aj
+image = images/smpfloor.png
+rect = 129 113 128 112
+offset = 209 274
+type = 9
+kind = 0
+
+# stone
+
+[tile smpwall_000]
+layer = wall_left
+code = ba
+image = images/smpwall.png
+rect = 0 0 64 80
+offset = 273 306
+type = 2
+kind = 0
+
+# stone
+
+[tile smpwall_001]
+layer = wall_right
+code = ba
+image = images/smpwall.png
+rect = 65 0 64 80
+offset = 209 306
+type = 3
+kind = 0
+
+# metal
+
+[tile smpwall_002]
+layer = wall_left
+code = bb
+image = images/smpwall.png
+rect = 130 0 64 80
+offset = 273 306
+type = 2
+kind = 0
+
+# metal
+
+[tile smpwall_003]
+layer = wall_right
+code = bb
+image = images/smpwall.png
+rect = 195 0 64 80
+offset = 209 306
+type = 3
+kind = 0
+
+# crate
+
+[tile smpprops_000]
+layer = object
+image = images/smpprops.png
+rect = 0 0 128 104
+offset = 209 282
+type = 4
+kind = 0
+damaged = smpprops_001
+
+# crate_broken
+
+[tile smpprops_001]
+layer = object
+image = images/smpprops.png
+rect = 129 0 128 78
+offset = 209 308
+type = 4
+kind = 0
+
+# barrel
+
+[tile smpprops_002]
+layer = object
+image = images/smpprops.png
+rect = 258 0 128 94
+offset = 209 292
+type = 4
+kind = 0
+
+# pillar
+
+[tile smpprops_003]
+layer = object
+image = images/smpprops.png
+rect = 387 0 128 164
+offset = 209 222
+type = 5
+kind = 0
+
+# long_crate_a
+
+[tile smpprops_004]
+layer = object
+image = images/smpprops.png
+rect = 516 0 128 98
+offset = 209 288
+type = 4
+kind = 0
+next_part = smpprops_005 1 0 0
+
+# long_crate_b
+
+[tile smpprops_005]
+layer = object
+image = images/smpprops.png
+rect = 645 0 128 98
+offset = 209 288
+type = 4
+kind = 0
+next_part = smpprops_004 -1 0 0

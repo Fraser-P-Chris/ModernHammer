@@ -1,0 +1,100 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/rules/animated_objects.txt; no value or text comes from the game.
+
+format = 1
+
+[object 0]
+pos = 0 0 0
+direction = 0
+object_type = 9
+animation_id = 0
+animation_group = 229
+animated_type = 0
+animation_ids = 0 0 0 0 0 0 0 0
+in_cells = 0 -1 -1 -1 -1 -1 -1 -1
+visual_bits = 654073696 -1 -1 -1 -1 -1 -1 -1
+move_bits = 0 -1 -1 -1 -1 -1 -1 -1
+visibility = 16
+protection = 40
+min_delay_ms = 0
+delay_range_ms = 1
+
+[object 1]
+pos = 0 0 0
+direction = 0
+object_type = 5
+animation_id = 0
+animation_group = 166
+animated_type = 1
+animation_ids = 0 0 0 0 0 0 0 0
+in_cells = 0 -1 -1 -1 -1 -1 -1 -1
+visual_bits = 863342746 -1 -1 -1 -1 -1 -1 -1
+move_bits = 0 -1 -1 -1 -1 -1 -1 -1
+visibility = 66
+protection = 33
+min_delay_ms = 0
+delay_range_ms = 1
+
+[object 2]
+pos = 0 0 0
+direction = 0
+object_type = 1
+animation_id = 0
+animation_group = 909
+animated_type = 8
+animation_ids = 0 0 0 0 0 0 0 0
+in_cells = 0 -1 -1 -1 -1 -1 -1 -1
+visual_bits = 0 -1 -1 -1 -1 -1 -1 -1
+move_bits = 0 -1 -1 -1 -1 -1 -1 -1
+visibility = 16
+protection = 91
+min_delay_ms = 0
+delay_range_ms = 1
+
+[object 3]
+pos = 0 0 0
+direction = 0
+object_type = 6
+animation_id = 0
+animation_group = 534
+animated_type = 0
+animation_ids = 0 0 0 0 0 0 0 0
+in_cells = 0 -1 -1 -1 -1 -1 -1 -1
+visual_bits = 0 -1 -1 -1 -1 -1 -1 -1
+move_bits = 0 -1 -1 -1 -1 -1 -1 -1
+visibility = 24
+protection = 80
+min_delay_ms = 0
+delay_range_ms = 1
+
+[object 4]
+pos = 0 0 0
+direction = 0
+object_type = 5
+animation_id = 0
+animation_group = 637
+animated_type = 8
+animation_ids = 0 0 0 0 0 0 0 0
+in_cells = 0 -1 -1 -1 -1 -1 -1 -1
+visual_bits = 68931 -1 -1 -1 -1 -1 -1 -1
+move_bits = 30415 -1 -1 -1 -1 -1 -1 -1
+visibility = 24
+protection = 17
+min_delay_ms = 0
+delay_range_ms = 1
+
+[object 5]
+pos = 0 0 0
+direction = 0
+object_type = 9
+animation_id = 0
+animation_group = 747
+animated_type = 7
+animation_ids = 0 0 0 0 0 0 0 0
+in_cells = 0 -1 -1 -1 -1 -1 -1 -1
+visual_bits = 0 -1 -1 -1 -1 -1 -1 -1
+move_bits = 0 -1 -1 -1 -1 -1 -1 -1
+visibility = 1
+protection = 55
+min_delay_ms = 71296
+delay_range_ms = 7935

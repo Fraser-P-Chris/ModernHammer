@@ -1,0 +1,149 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/maps/chapter01/reactors.txt; no value or text comes from the game.
+
+format = 1
+
+[reactor r0]
+pos = 55 45 0
+raw_0003 = 00
+direction = n
+class = reactor
+raw_0006 = 0000
+animation_id = 0
+animation_group = 0
+raw_000e = 00*38 000000000000000000000000
+enabled = 1
+type = premade_reinforcement
+trap_weapon = none
+auto_target = 0
+one_shot_per_turn = 0
+has_shot = 0
+record_message = (empty)
+sound = NO FILE
+premade_squad = 0
+premade_vehicle = 255
+squad_type = 0
+squad_level = 0
+ai_type = 0
+raw_015d = 000000
+
+[reactor r1]
+pos = 53 53 0
+raw_0003 = 00
+direction = 4
+class = reactor
+raw_0006 = 0000
+animation_id = 0
+animation_group = 0
+raw_000e = 00*38 000000000000000000000000
+enabled = 1
+type = message
+trap_weapon = none
+auto_target = 0
+one_shot_per_turn = 0
+has_shot = 0
+record_message = Sample text 38.
+sound = NO FILE
+premade_squad = 255
+premade_vehicle = 255
+squad_type = 0
+squad_level = 0
+ai_type = 0
+raw_015d = 000000
+message = Sample text 46.
+
+[reactor r2]
+pos = 77 55 0
+raw_0003 = 00
+direction = n
+class = reactor
+raw_0006 = 0000
+animation_id = 0
+animation_group = 0
+raw_000e = 00*38 000000000000000000000000
+enabled = 1
+type = door_lock
+trap_weapon = none
+auto_target = 0
+one_shot_per_turn = 0
+has_shot = 0
+record_message = (empty)
+sound = NO FILE
+premade_squad = 255
+premade_vehicle = 255
+squad_type = 0
+squad_level = 0
+ai_type = 0
+raw_015d = 000000
+
+[reactor r3]
+pos = 76 51 0
+raw_0003 = 00
+direction = n
+class = reactor
+raw_0006 = 0000
+animation_id = 0
+animation_group = 0
+raw_000e = 00*38 000000000000000000000000
+enabled = 1
+type = deleted
+trap_weapon = none
+auto_target = 0
+one_shot_per_turn = 0
+has_shot = 0
+record_message = Sample text 83.
+sound = sample.wav
+premade_squad = 255
+premade_vehicle = 255
+squad_type = 0
+squad_level = 0
+ai_type = 0
+raw_015d = 000000
+
+[reactor r4]
+pos = 70 58 0
+raw_0003 = 00
+direction = n
+class = reactor
+raw_0006 = 0000
+animation_id = 0
+animation_group = 0
+raw_000e = 00*38 000000000000000000000000
+enabled = 1
+type = premade_reinforcement
+trap_weapon = none
+auto_target = 0
+one_shot_per_turn = 0
+has_shot = 0
+record_message = (empty)
+sound = NO FILE
+premade_squad = 1
+premade_vehicle = 255
+squad_type = 0
+squad_level = 0
+ai_type = 0
+raw_015d = 000000
+
+[reactor r5]
+pos = 77 50 0
+raw_0003 = 00
+direction = n
+class = reactor
+raw_0006 = 0000
+animation_id = 0
+animation_group = 0
+raw_000e = 00*38 000000000000000000000000
+enabled = 1
+type = premade_reinforcement
+trap_weapon = none
+auto_target = 0
+one_shot_per_turn = 0
+has_shot = 0
+record_message = (empty)
+sound = NO FILE
+premade_squad = 3
+premade_vehicle = 255
+squad_type = 0
+squad_level = 0
+ai_type = 0
+raw_015d = 000000

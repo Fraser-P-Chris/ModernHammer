@@ -1,0 +1,43 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/rules/destroy.txt; no value or text comes from the game.
+
+format = 1
+
+[object_files]
+file = destroy
+
+[rule 0]
+weapons = 23,33
+object_types = 13
+object_file = 0
+frames = 0-8
+
+[rule 1]
+weapons = 26,69
+object_types = 66
+object_file = 0
+frames = 0-0
+
+[rule 2]
+weapons = 16,99
+object_types = 24
+object_file = 0
+frames = 0-4
+
+[rule 3]
+weapons = 98,45
+object_types = 27
+object_file = 0
+frames = 0-3
+
+[rule 4]
+weapons = 28,12
+object_types = 77
+object_file = 0
+frames = 0-3
+
+[rule 5]
+weapons = 45,45
+object_types = 22
+object_file = 0
+frames = 0-7

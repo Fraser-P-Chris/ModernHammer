@@ -1,0 +1,18 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/tiles/occlusion.txt; no value or text comes from the game.
+
+format = 1
+
+[occlusion]
+delta = 0 0 0
+delta = 0 0 1
+delta = 0 0 4
+delta = 1 0 0
+delta = 1 0 1
+delta = 1 0 5
+delta = 1 0 4
+delta = 0 1 0
+delta = 0 1 1
+delta = 0 1 2
+delta = 0 1 8
+delta = 1 1 0

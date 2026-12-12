@@ -1,0 +1,142 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/maps/chapter01/animations.txt; no value or text comes from the game.
+
+format = 1
+
+[animation a0]
+pos = 60 46 0
+raw_0003 = 00
+direction = n
+class = animated
+raw_0006 = 0000
+animation_id = 18
+animation_group = 115
+raw_000e = 0000000000000000 00*30 000000000000000000000000
+animated_type = 1
+raw_0041 = 000000
+animation_ids = 0 0 0 0 0 0 0 0
+cells = 60,46,0 - - - - - - -
+blocks_sight = 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+blocks_move = 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+visibility = 63
+protection = 63
+raw_00c6 = 000000000000
+min_delay_ms = 78753
+delay_range_ms = 17320
+raw_00d4 = 00 00*19
+queue = 00*12 00000000
+
+[animation a1]
+pos = 68 42 0
+raw_0003 = 00
+direction = n
+class = animated
+raw_0006 = 0000
+animation_id = 89
+animation_group = 851
+raw_000e = 0000000000000000 00*30 000000000000000000000000
+animated_type = 1
+raw_0041 = 000000
+animation_ids = 0 0 0 0 0 0 0 0
+cells = 68,42,0 - - - - - - -
+blocks_sight = 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+blocks_move = 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+visibility = 10
+protection = 61
+raw_00c6 = 000000000000
+min_delay_ms = 39238
+delay_range_ms = 73764
+raw_00d4 = 00 00*19
+queue = 00*12 00000000
+
+[animation a2]
+pos = 62 52 0
+raw_0003 = 00
+direction = n
+class = animated
+raw_0006 = 0000
+animation_id = 10
+animation_group = 304
+raw_000e = 0000000000000000 00*30 000000000000000000000000
+animated_type = 1
+raw_0041 = 000000
+animation_ids = 0 0 0 0 0 0 0 0
+cells = 62,52,0 - - - - - - -
+blocks_sight = 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+blocks_move = 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+visibility = 71
+protection = 90
+raw_00c6 = 000000000000
+min_delay_ms = 29271
+delay_range_ms = 66072
+raw_00d4 = 00 00*19
+queue = 00*12 00000000
+
+[animation a3]
+pos = 50 59 0
+raw_0003 = 00
+direction = n
+class = animated
+raw_0006 = 0000
+animation_id = 72
+animation_group = 390
+raw_000e = 0000000000000000 00*30 000000000000000000000000
+animated_type = 1
+raw_0041 = 000000
+animation_ids = 0 0 0 0 0 0 0 0
+cells = 50,59,0 - - - - - - -
+blocks_sight = 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+blocks_move = 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+visibility = 42
+protection = 80
+raw_00c6 = 000000000000
+min_delay_ms = 0
+delay_range_ms = 1
+raw_00d4 = 00 00*19
+queue = 00*12 00000000
+
+[animation a4]
+pos = 54 45 0
+raw_0003 = 00
+direction = n
+class = animated
+raw_0006 = 0000
+animation_id = 83
+animation_group = 550
+raw_000e = 00000000000000 00*31 000000000000000000000000
+animated_type = 1
+raw_0041 = 000000
+animation_ids = 0 0 0 0 0 0 0 0
+cells = 54,45,0 - - - - - - -
+blocks_sight = 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+blocks_move = 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+visibility = 79
+protection = 20
+raw_00c6 = 000000000000
+min_delay_ms = 0
+delay_range_ms = 1
+raw_00d4 = 00 00*19
+queue = 00*12 00000000
+
+[animation a5]
+pos = 60 54 0
+raw_0003 = 00
+direction = n
+class = animated
+raw_0006 = 0000
+animation_id = 81
+animation_group = 167
+raw_000e = 0000000000000000 00*30 000000000000000000000000
+animated_type = 1
+raw_0041 = 000000
+animation_ids = 0 0 0 0 0 0 0 0
+cells = 60,54,0 - - - - - - -
+blocks_sight = 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+blocks_move = 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+visibility = 27
+protection = 24
+raw_00c6 = 000000000000
+min_delay_ms = 0
+delay_range_ms = 1
+raw_00d4 = 00 00*19
+queue = 00*12 00000000

@@ -1,0 +1,86 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/text/briefings.txt; no value or text comes from the game.
+
+format = 1
+
+[mission 1]
+line = Sample text 2.\n
+line = Sample text 3.
+line = Sample text 4.
+line = Sample text 5.
+line = Sample text 6.\n
+line = Sample text 7.
+line = Sample text 8.
+line = Sample text 9.
+line = Sample text 10.
+line = Sample text 11.\n
+line = Sample text 12.\n
+line = Sample text 13.\n
+
+[mission 2]
+line = Sample text 14.\n
+line = Sample text 15.
+line = Sample text 16.
+line = Sample text 17.\n
+line = Sample text 18.
+line = Sample text 19.
+line = Sample text 20.
+line = Sample text 21.\n
+line = Sample text 22.\n
+line = Sample text 23.\n
+
+[mission 3]
+line = Sample text 24.\n
+line = Sample text 25.
+line = Sample text 26.
+line = Sample text 27.\n
+line = Sample text 28.
+line = Sample text 29.
+line = Sample text 30.\n
+line = Sample text 31.
+line = Sample text 32.
+line = Sample text 33.\n
+line = Sample text 34.
+line = Sample text 35.
+
+[mission 4]
+line = Sample text 36.\n
+line = Sample text 37.
+line = Sample text 38.\n
+line = Sample text 39.
+line = Sample text 40.
+line = Sample text 41.
+line = Sample text 42.
+line = Sample text 43.
+line = Sample text 44.\n
+line = Sample text 45.
+line = Sample text 46.
+line = Sample text 47.
+
+[mission 5]
+line = Sample text 48.\n
+line = Sample text 49.
+line = Sample text 50.
+line = Sample text 51.\n
+line = Sample text 52.
+line = Sample text 53.
+line = Sample text 54.
+line = Sample text 55.\n
+line = Sample text 56.
+line = Sample text 57.\n
+line = Sample text 58.
+line = Sample text 59.\n
+
+[mission 6]
+line = Sample text 60.\n
+line = Sample text 61.
+line = Sample text 62.
+line = Sample text 63.\n
+line = Sample text 64.
+line = Sample text 65.
+line = Sample text 66.
+line = Sample text 67.
+line = Sample text 68.\n
+line = Sample text 69.
+line = Sample text 70.\n
+line = Sample text 71.\n

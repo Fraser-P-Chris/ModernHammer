@@ -1,0 +1,46 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/rules/colour_cycles.txt; no value or text comes from the game.
+
+format = 1
+
+[cycle 0]
+start_colour = 447
+end_colour = 910
+active = 1
+timer = 8
+timer_per = 35
+
+[cycle 1]
+start_colour = 515
+end_colour = 776
+active = 1
+timer = 4
+timer_per = 626
+
+[cycle 2]
+start_colour = 999
+end_colour = 324
+active = 1
+timer = 6
+timer_per = 79
+
+[cycle 3]
+start_colour = 259
+end_colour = 971
+active = 1
+timer = 4
+timer_per = 670
+
+[cycle 4]
+start_colour = 481
+end_colour = 255
+active = 1
+timer = 1
+timer_per = 700
+
+[cycle 5]
+start_colour = 868
+end_colour = 870
+active = 1
+timer = 7
+timer_per = 440

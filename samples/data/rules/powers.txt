@@ -1,0 +1,94 @@
+# Sample data, made up by tools/make_samples.py (samples/README.md).
+# Same layout as data/rules/powers.txt; no value or text comes from the game.
+
+format = 1
+
+[power 0]
+name = Sample Name 2
+force_points = 6
+radius = 5
+strength = 61
+duration = 1
+max_range = 88
+obliterates_target = no
+transparency = -1
+armour_damage = 6d6
+character_damage = 2d6
+penetration = 45+2d10
+line_of_sight_only = yes
+sounds = Sample Sample Sample
+
+[power 1]
+name = Sample Name 15
+force_points = 0
+radius = 0
+strength = 50
+duration = 0
+max_range = 25
+obliterates_target = no
+transparency = -1
+armour_damage = 3d10
+character_damage = 8d24+9d91
+penetration = 1+1d1+1d5+1d85
+line_of_sight_only = yes
+sounds = Sample Sample
+
+[power 2]
+name = Sample Name 28
+force_points = 1
+radius = 0
+strength = 0
+duration = 5
+max_range = 41
+obliterates_target = no
+transparency = 1
+armour_damage = 0 Sample
+character_damage = 0 Sample
+penetration = 0 Sample
+line_of_sight_only = yes
+sounds = Sample Sample Sample
+
+[power 3]
+name = Sample Name 41
+force_points = 1
+radius = 0
+strength = 0
+duration = 0
+max_range = 34
+obliterates_target = no
+transparency = -1
+armour_damage = 0 Sample
+character_damage = 0 Sample
+penetration = 0 Sample
+line_of_sight_only = yes
+sounds = Sample
+
+[power 4]
+name = Sample Name 54
+force_points = 0
+radius = 1
+strength = 0
+duration = 0
+max_range = 89
+obliterates_target = no
+transparency = 1
+armour_damage = 0 Sample
+character_damage = 0 Sample
+penetration = 0 Sample
+line_of_sight_only = yes
+sounds = Sample
+
+[power 5]
+name = Sample Name 67
+force_points = 5
+radius = 5
+strength = 0
+duration = 7
+max_range = 95
+obliterates_target = no
+transparency = 0
+armour_damage = 0 Sample
+character_damage = 0 Sample
+penetration = 0 Sample
+line_of_sight_only = yes
+sounds = Sample Sample Sample
